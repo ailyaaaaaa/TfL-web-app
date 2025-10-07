@@ -6,6 +6,7 @@ download the following packages:
     npm install express
     npm install ejs
     npm install mysql
+    npm install mysql2
     npm install bcrypt
     npm install express-session 
     npm install express-validator 

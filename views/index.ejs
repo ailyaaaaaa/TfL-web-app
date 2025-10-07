@@ -1,0 +1,15 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Welcome to <%=data.name%></title>
+    <link rel="stylesheet"  type="text/css" href="/main.css" />
+  </head>
+  <!-- Add header to the page -->
+  <%- include('header') %>
+  <body>
+    <h1>
+      Welcome to <span class="shop-name"><%= data.name %></span>
+    </h1>
+    <p><a href="about">About <%=data.name%></a></p>
+  </body>
+</html>
